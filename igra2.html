@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Igra 2 - Kviz Potjera</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="play-page">
+    <!-- Ekran za učitavanje pitanja -->
+    <div id="load-screen">
+        <div class="load-container">
+            <h2><i class="fa-solid fa-folder-open"></i> Učitaj pitanja</h2>
+            <p>Odaberi JSON ili TXT fajl sa pitanjima</p>
+            <input type="file" id="file-input" accept=".json,.txt">
+            <button id="start-button" disabled>Započni igru</button>
+            <a href="play.html" class="back-link">← Nazad</a>
+            
+            <div class="file-format">
+                <h4>Format fajla (JSON):</h4>
+                <pre>[
+  {
+    "pitanje": "Glavni grad Srbije?",
+    "a": "Beograd",
+    "b": "Novi Sad",
+    "c": "Niš",
+    "tacan": "a"
+  }
+]</pre>
+            </div>
+            <div style="margin: 30px 0;">
+                <label for="prednost-select" style="font-size: 1.2rem; display: block; margin-bottom: 10px;">
+                    Prednost igrača (broj koraka):
+                </label>
+                <select id="prednost-select" style="padding:10px 20px;font-size:1.1rem;border-radius:10px;border:2px solid rgba(255,255,255,0.5);background:#1e293b;color:#ffffff;cursor:pointer;">
+                    <option value="1">1 korak</option>
+                    <option value="2" selected>2 koraka (default)</option>
+                    <option value="3">3 koraka</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ekran igre -->
+    <div id="game-screen" style="display: none;">
+        <!-- Indikatori statusa odgovora -->
+        <div class="answer-indicators">
+            <div class="indicator lovac-side">
+                <span class="player-label">TRAGAČ:</span>
+                <span id="lovac-indicator" class="indicator-status">Nije odgovoreno</span>
+            </div>
+            <div class="indicator igrac-side">
+                <span class="player-label">IGRAČ:</span>
+                <span id="igrac-indicator" class="indicator-status">Nije odgovoreno</span>
+            </div>
+        </div>
+
+        <!-- Pitanje -->
+        <div class="question-container">
+            <h2 id="question-text"></h2>
+        </div>
+
+        <!-- Odgovori -->
+        <div id="answers-container" class="answers-grid"></div>
+
+        <!-- Timer box (levo) -->
+        <div id="timer-box-left" style="display: none;">
+            <div class="timer-content">
+                <span id="timer-count-left">5</span>
+            </div>
+        </div>
+
+        <!-- Timer box (desno) -->
+        <div id="timer-box-right" style="display: none;">
+            <div class="timer-content">
+                <span id="timer-count-right">5</span>
+            </div>
+        </div>
+
+        <!-- Pyramid overlay -->
+        <div id="pyramid-overlay" style="display: none;">
+            <div class="pyramid-container">
+                <h2>POZICIJE IGRAČA</h2>
+                <div id="pyramid"></div>
+            </div>
+        </div>
+
+        <!-- Result overlay -->
+        <div id="result-overlay" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.95); z-index: 2000;">
+            <div class="result-content">
+                <h2 style="font-size: 2.5rem; margin-bottom: 40px; text-align: center;">ODGOVORI</h2>
+                <div class="result-row">
+                    <div class="result-player lovac-result">
+                        <h3>TRAGAČ</h3>
+                        <p class="answer-given" id="lovac-answer"></p>
+                    </div>
+                    <div class="result-player igrac-result">
+                        <h3>IGRAČ</h3>
+                        <p class="answer-given" id="igrac-answer"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Answer status overlay -->
+        <div id="answer-status-overlay" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.95); z-index: 2000;">
+            <div class="result-content">
+                <h2 style="font-size: 2.5rem; margin-bottom: 40px; text-align: center;">REZULTATI</h2>
+                <div class="result-row">
+                    <div class="result-player lovac-result">
+                        <h3>TRAGAČ</h3>
+                        <p class="answer-status" id="lovac-status-final"></p>
+                    </div>
+                    <div class="result-player igrac-result">
+                        <h3>IGRAČ</h3>
+                        <p class="answer-status" id="igrac-status-final"></p>
+                    </div>
+                </div>
+                <div class="correct-answer">
+                    <p>Tačan odgovor: <strong id="correct-answer-final"></strong></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- End game overlay -->
+        <div id="endgame-overlay" style="display: none;">
+            <div class="endgame-content">
+                <h1 id="winner-text"></h1>
+                <div class="final-scoreboard">
+                    <div class="final-score">
+                        <span class="label">TRAGAČ</span>
+                        <span class="value" id="final-lovac">0</span>
+                    </div>
+                    <div class="final-score">
+                        <span class="label">IGRAČ</span>
+                        <span class="value" id="final-igrac">3</span>
+                    </div>
+                </div>
+                <button onclick="location.reload()">Nova igra</button>
+                <a href="play.html" class="back-link">← Nazad na meni</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

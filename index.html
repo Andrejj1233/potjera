@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Potjera - Skolski kviz</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>POTJERA</h1>
+            <p class="subtitle">Znanje protiv vremena i tragača.</p>
+        </header>
+
+        <main>
+            <button class="play-button" onclick="location.href='play.html'">
+                <span>IGRAJ</span>
+            </button>
+        </main>
+
+        <footer>
+            <div class="rules">
+                <h1><i class="fa-solid fa-list-check"></i> Pravila igre – Potjera</h1>
+
+    <h2><i class="fa-solid fa-bullseye"></i> Cilj igre</h2>
+    <p>
+      Cilj igre je da takmičari osvoje bodove, pobjegnu od tragača i u završnoj fazi zajednički pobijede tragača.
+    </p>
+
+    <!-- FAZA 1 -->
+    <div class="phase">
+      <h2><i class="fa-solid fa-stopwatch"></i> Faza 1: Brza pitanja</h2>
+      <ul>
+        <li><i class="fa-solid fa-user icon"></i> Igrač odgovara na pitanja voditelja.</li>
+        <li><i class="fa-solid fa-clock icon"></i> Trajanje: <b>2 minute</b>.</li>
+        <li><i class="fa-solid fa-check icon"></i> Svaki tačan odgovor donosi <b>1 bod</b>.</li>
+        <li><i class="fa-solid fa-xmark icon"></i> Netačni odgovori ne donose bodove.</li>
+        <li><i class="fa-solid fa-arrow-right icon"></i> Ostvareni bodovi koriste se u drugoj fazi.</li>
+      </ul>
+    </div>
+
+    <!-- FAZA 2 -->
+    <div class="phase">
+      <h2><i class="fa-solid fa-person-running"></i> Faza 2: Potjera</h2>
+      <ul>
+        <li><i class="fa-solid fa-chess-board icon"></i> Igrač igra protiv tragača.</li>
+        <li><i class="fa-solid fa-forward icon"></i> Početna pozicija: <b>2 polja prednosti</b>.</li>
+      </ul>
+
+      <h3><i class="fa-solid fa-handshake"></i> Ponude tragača</h3>
+      <ul>
+        <li><i class="fa-solid fa-arrow-up icon"></i> <b>3 polja prednosti</b> – manji broj bodova</li>
+        <li><i class="fa-solid fa-equals icon"></i> <b>2 polja prednosti</b> – osvojeni bodovi iz faze 1</li>
+        <li><i class="fa-solid fa-arrow-down icon"></i> <b>1 polje prednosti</b> – veći broj bodova</li>
+      </ul>
+
+      <ul>
+        <li><i class="fa-solid fa-check icon"></i> Tačan odgovor pomjera igrača jedno polje naprijed.</li>
+        <li><i class="fa-solid fa-xmark icon"></i> Netačan odgovor pomjera tragača jedno polje.</li>
+        <li><i class="fa-solid fa-flag-checkered icon"></i> Ako igrač stigne do kraja – uspješno bježi.</li>
+        <li><i class="fa-solid fa-skull icon"></i> Ako ga tragač sustigne – igrač ispada.</li>
+      </ul>
+    </div>
+
+    <!-- FAZA 3 -->
+    <div class="phase">
+      <h2><i class="fa-solid fa-trophy"></i> Faza 3: Završna potjera</h2>
+      <ul>
+        <li><i class="fa-solid fa-users icon"></i> Učestvuju svi igrači koji su pobjegli tragaču.</li>
+        <li><i class="fa-solid fa-clock icon"></i> Igrači imaju <b>2 minute</b> za odgovore.</li>
+        <li><i class="fa-solid fa-plus icon"></i> Cilj je odgovoriti na što više pitanja.</li>
+      </ul>
+
+      <h3><i class="fa-solid fa-user-secret"></i> Igra tragača</h3>
+      <ul>
+        <li><i class="fa-solid fa-clock icon"></i> Tragač ima <b>2 minute</b>.</li>
+        <li><i class="fa-solid fa-scale-balanced icon"></i>
+          Ako tragač dostigne ili premaši broj tačnih odgovora igrača – <b>igrači gube</b>.
+        </li>
+        <li><i class="fa-solid fa-medal icon"></i>
+          Ako ne dostigne taj broj – <b>igrači pobjeđuju i osvajaju zajedničke bodove</b>.
+        </li>
+      </ul>
+    </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

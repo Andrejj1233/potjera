@@ -1,0 +1,2004 @@
+{
+  "pitanja": [
+    {
+      "id": 1,
+      "pitanje": "Koja je najveća planeta u Sunčevom sistemu?",
+      "odgovori": {
+        "a": "Jupiter",
+        "b": "Saturn",
+        "c": "Neptun"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 2,
+      "pitanje": "Ko je naslikao Mona Lisu?",
+      "odgovori": {
+        "a": "Leonardo da Vinci",
+        "b": "Michelangelo",
+        "c": "Rafael"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 3,
+      "pitanje": "Koji ocean je najveći na svetu?",
+      "odgovori": {
+        "a": "Atlantski",
+        "b": "Indijski",
+        "c": "Tihi"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 4,
+      "pitanje": "U kojoj godini je počeo Prvi svetski rat?",
+      "odgovori": {
+        "a": "1912",
+        "b": "1914",
+        "c": "1916"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 5,
+      "pitanje": "Koja je najbrža kopnena životinja?",
+      "odgovori": {
+        "a": "Lav",
+        "b": "Gepard",
+        "c": "Antilopa"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 6,
+      "pitanje": "Ko je napisao 'Romeo i Juliju'?",
+      "odgovori": {
+        "a": "Charles Dickens",
+        "b": "William Shakespeare",
+        "c": "Jane Austen"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 7,
+      "pitanje": "Koliko kontinenata ima na Zemlji?",
+      "odgovori": {
+        "a": "5",
+        "b": "6",
+        "c": "7"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 8,
+      "pitanje": "Koja je najduža reka na svetu?",
+      "odgovori": {
+        "a": "Nil",
+        "b": "Amazon",
+        "c": "Jangce"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 9,
+      "pitanje": "U kojoj zemlji se nalaze piramide u Gizi?",
+      "odgovori": {
+        "a": "Irak",
+        "b": "Egipat",
+        "c": "Meksiko"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 10,
+      "pitanje": "Koliko je planeta u Sunčevom sistemu?",
+      "odgovori": {
+        "a": "7",
+        "b": "8",
+        "c": "9"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 11,
+      "pitanje": "Ko je izumeo telefon?",
+      "odgovori": {
+        "a": "Thomas Edison",
+        "b": "Nikola Tesla",
+        "c": "Alexander Graham Bell"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 12,
+      "pitanje": "Koja je najveća pustinja na svetu?",
+      "odgovori": {
+        "a": "Sahara",
+        "b": "Gobi",
+        "c": "Arabijska"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 13,
+      "pitanje": "Koliko ima igračkih karata u standardnom špilu?",
+      "odgovori": {
+        "a": "48",
+        "b": "52",
+        "c": "54"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 14,
+      "pitanje": "Koja je najveća životinja na svetu?",
+      "odgovori": {
+        "a": "Afrički slon",
+        "b": "Plavi kit",
+        "c": "Žirafa"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 15,
+      "pitanje": "Ko je naslikao 'Zvezdanu noć'?",
+      "odgovori": {
+        "a": "Pablo Picasso",
+        "b": "Vincent van Gogh",
+        "c": "Claude Monet"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 16,
+      "pitanje": "Koliko je boja u dugi?",
+      "odgovori": {
+        "a": "5",
+        "b": "6",
+        "c": "7"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 17,
+      "pitanje": "Koja je najmasnija planeta u Sunčevom sistemu?",
+      "odgovori": {
+        "a": "Merkur",
+        "b": "Venera",
+        "c": "Zemlja"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 18,
+      "pitanje": "U kojoj godini je pao Berlinski zid?",
+      "odgovori": {
+        "a": "1987",
+        "b": "1988",
+        "c": "1989"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 19,
+      "pitanje": "Koji gas životinje udišu?",
+      "odgovori": {
+        "a": "Ugljen-dioksid",
+        "b": "Kiseonik",
+        "c": "Azot"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 20,
+      "pitanje": "Ko je napisao 'Rat i mir'?",
+      "odgovori": {
+        "a": "Fjodor Dostojevski",
+        "b": "Lav Tolstoj",
+        "c": "Anton Čehov"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 21,
+      "pitanje": "Koja je valuta Japana?",
+      "odgovori": {
+        "a": "Juan",
+        "b": "Won",
+        "c": "Jen"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 22,
+      "pitanje": "Koliko je dana u prestupnoj godini?",
+      "odgovori": {
+        "a": "364",
+        "b": "365",
+        "c": "366"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 23,
+      "pitanje": "Koji muzički instrument ima 88 dirki?",
+      "odgovori": {
+        "a": "Orgulje",
+        "b": "Klavir",
+        "c": "Harmonika"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 24,
+      "pitanje": "Koja je najveća članica EU po površini?",
+      "odgovori": {
+        "a": "Nemačka",
+        "b": "Španija",
+        "c": "Francuska"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 25,
+      "pitanje": "Ko je napisao 'Odiseju'?",
+      "odgovori": {
+        "a": "Homer",
+        "b": "Sofokle",
+        "c": "Euripid"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 26,
+      "pitanje": "Koliko je sati u tri dana?",
+      "odgovori": {
+        "a": "48",
+        "b": "60",
+        "c": "72"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 27,
+      "pitanje": "Koja je najpoznatija kula u Parizu?",
+      "odgovori": {
+        "a": "Big Ben",
+        "b": "Ajfelova kula",
+        "c": "Kosi toranj"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 28,
+      "pitanje": "Koji sport igra se na Vimbldonu?",
+      "odgovori": {
+        "a": "Fudbal",
+        "b": "Kriket",
+        "c": "Tenis"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 29,
+      "pitanje": "Koliko je noga kod pauka?",
+      "odgovori": {
+        "a": "6",
+        "b": "8",
+        "c": "10"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 30,
+      "pitanje": "U kojoj godini je Kristofor Kolombo otkrio Ameriku?",
+      "odgovori": {
+        "a": "1492",
+        "b": "1498",
+        "c": "1500"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 31,
+      "pitanje": "Koja je najveća žlezda u ljudskom telu?",
+      "odgovori": {
+        "a": "Pankreas",
+        "b": "Jetra",
+        "c": "Bubreg"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 32,
+      "pitanje": "Ko je režirao film 'Kum'?",
+      "odgovori": {
+        "a": "Martin Scorsese",
+        "b": "Francis Ford Coppola",
+        "c": "Steven Spielberg"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 33,
+      "pitanje": "Koliko je svetskih ratova bilo u 20. veku?",
+      "odgovori": {
+        "a": "1",
+        "b": "2",
+        "c": "3"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 34,
+      "pitanje": "Koja je najtvđa prirodna supstanca?",
+      "odgovori": {
+        "a": "Zlato",
+        "b": "Gvožđe",
+        "c": "Dijamant"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 35,
+      "pitanje": "Koji je najveći organ u ljudskom telu?",
+      "odgovori": {
+        "a": "Jetra",
+        "b": "Pluća",
+        "c": "Koža"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 36,
+      "pitanje": "Ko je bio prvi čovek na Mesecu?",
+      "odgovori": {
+        "a": "Buzz Aldrin",
+        "b": "Neil Armstrong",
+        "c": "Yuri Gagarin"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 37,
+      "pitanje": "Koliko je dana u februaru u prestupnoj godini?",
+      "odgovori": {
+        "a": "28",
+        "b": "29",
+        "c": "30"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 38,
+      "pitanje": "Koji je simbol za zlato u periodnom sistemu?",
+      "odgovori": {
+        "a": "Go",
+        "b": "Gd",
+        "c": "Au"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 39,
+      "pitanje": "Ko je napisao 'Harry Potter' serijal?",
+      "odgovori": {
+        "a": "J.R.R. Tolkien",
+        "b": "J.K. Rowling",
+        "c": "C.S. Lewis"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 40,
+      "pitanje": "Koja je najduža reka u Evropi?",
+      "odgovori": {
+        "a": "Dunav",
+        "b": "Volga",
+        "c": "Ren"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 41,
+      "pitanje": "Koliko je stupnjeva u pravom uglu?",
+      "odgovori": {
+        "a": "45",
+        "b": "60",
+        "c": "90"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 42,
+      "pitanje": "Koja je najmnogoljudnija zemlja na svetu?",
+      "odgovori": {
+        "a": "Indija",
+        "b": "Kina",
+        "c": "SAD"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 43,
+      "pitanje": "Ko je komponovao 'Devetu simfoniju'?",
+      "odgovori": {
+        "a": "Mozart",
+        "b": "Beethoven",
+        "c": "Bach"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 44,
+      "pitanje": "Koliko je igrača u fudbalskoj ekipi na terenu?",
+      "odgovori": {
+        "a": "9",
+        "b": "10",
+        "c": "11"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 45,
+      "pitanje": "Koja je najmasnija civilizacija Južne Amerike?",
+      "odgovori": {
+        "a": "Asteci",
+        "b": "Maje",
+        "c": "Inke"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 46,
+      "pitanje": "U kojoj državi je Velika Kineska zid?",
+      "odgovori": {
+        "a": "Japan",
+        "b": "Kina",
+        "c": "Mongolija"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 47,
+      "pitanje": "Koliko je struna na gitari?",
+      "odgovori": {
+        "a": "4",
+        "b": "5",
+        "c": "6"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 48,
+      "pitanje": "Koji je najbrži način ljudskog transporta ikada napravljen?",
+      "odgovori": {
+        "a": "Avion",
+        "b": "Raketa",
+        "c": "Brod"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 49,
+      "pitanje": "Ko je napisao '1984'?",
+      "odgovori": {
+        "a": "Aldous Huxley",
+        "b": "George Orwell",
+        "c": "Ray Bradbury"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 50,
+      "pitanje": "Koliko je meseci u godini ima 31 dan?",
+      "odgovori": {
+        "a": "5",
+        "b": "6",
+        "c": "7"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 51,
+      "pitanje": "Koja boja nastaje mešanjem crvene i bele?",
+      "odgovori": {
+        "a": "Ružičasta",
+        "b": "Ljubičasta",
+        "c": "Narandžasta"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 52,
+      "pitanje": "Koji je najviši planinski vrh na svetu?",
+      "odgovori": {
+        "a": "K2",
+        "b": "Mont Everest",
+        "c": "Kilimandžaro"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 53,
+      "pitanje": "Koliko je kostiju u ljudskom telu?",
+      "odgovori": {
+        "a": "186",
+        "b": "206",
+        "c": "226"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 54,
+      "pitanje": "Koja životinja je nacionalni simbol Australije?",
+      "odgovori": {
+        "a": "Koala",
+        "b": "Kengur",
+        "c": "Emu"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 55,
+      "pitanje": "U kojoj godini je završio Drugi svetski rat?",
+      "odgovori": {
+        "a": "1943",
+        "b": "1944",
+        "c": "1945"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 56,
+      "pitanje": "Koji je metal najzastupljeniji u Zemljinoj kori?",
+      "odgovori": {
+        "a": "Gvožđe",
+        "b": "Aluminijum",
+        "c": "Bakar"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 57,
+      "pitanje": "Ko je napisao 'Ilijade'?",
+      "odgovori": {
+        "a": "Vergilije",
+        "b": "Homer",
+        "c": "Ovidije"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 58,
+      "pitanje": "Koliko je zuba kod odraslog čoveka?",
+      "odgovori": {
+        "a": "28",
+        "b": "30",
+        "c": "32"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 59,
+      "pitanje": "Koja je valuta Velike Britanije?",
+      "odgovori": {
+        "a": "Euro",
+        "b": "Dolar",
+        "c": "Funta"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 60,
+      "pitanje": "Koji je najveći sisav na svetu?",
+      "odgovori": {
+        "a": "Plavi kit",
+        "b": "Afrički slon",
+        "c": "Bijeli ajkula"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 61,
+      "pitanje": "Ko je izmislio sijalicu?",
+      "odgovori": {
+        "a": "Nikola Tesla",
+        "b": "Thomas Edison",
+        "c": "Benjamin Franklin"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 62,
+      "pitanje": "Koliko je sekundi u jednom satu?",
+      "odgovori": {
+        "a": "3000",
+        "b": "3200",
+        "c": "3400"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 63,
+      "pitanje": "Koja država ima oblik čizme?",
+      "odgovori": {
+        "a": "Grčka",
+        "b": "Španija",
+        "c": "Italija"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 64,
+      "pitanje": "Ko je napisao 'Zločin i kaznu'?",
+      "odgovori": {
+        "a": "Lav Tolstoj",
+        "b": "Fjodor Dostojevski",
+        "c": "Anton Čehov"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 65,
+      "pitanje": "Koliko je stranica kod kocke?",
+      "odgovori": {
+        "a": "4",
+        "b": "6",
+        "c": "8"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 66,
+      "pitanje": "Koja je najhladnija planeta u Sunčevom sistemu?",
+      "odgovori": {
+        "a": "Neptun",
+        "b": "Uran",
+        "c": "Pluton"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 67,
+      "pitanje": "Koji instrument koristi dirigent?",
+      "odgovori": {
+        "a": "Violina",
+        "b": "Palica",
+        "c": "Harmonika"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 68,
+      "pitanje": "Koliko je minuta u jednom satu?",
+      "odgovori": {
+        "a": "50",
+        "b": "55",
+        "c": "60"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 69,
+      "pitanje": "Koja je najdublja tačka u okeanima?",
+      "odgovori": {
+        "a": "Marijski rov",
+        "b": "Rov Porto Riko",
+        "c": "Rov Tonga"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 70,
+      "pitanje": "Ko je naslikao 'Guernica'?",
+      "odgovori": {
+        "a": "Salvador Dali",
+        "b": "Pablo Picasso",
+        "c": "Joan Miro"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 71,
+      "pitanje": "Koliko je nula u milijardu?",
+      "odgovori": {
+        "a": "6",
+        "b": "7",
+        "c": "8"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 72,
+      "pitanje": "Koja je najveća riba na svetu?",
+      "odgovori": {
+        "a": "Veliki beli ajkula",
+        "b": "Kitova ajkula",
+        "c": "Tuna"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 73,
+      "pitanje": "U kojoj zemlji je nastao sport judo?",
+      "odgovori": {
+        "a": "Kina",
+        "b": "Japan",
+        "c": "Koreja"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 74,
+      "pitanje": "Ko je napisao 'Gospodar prstenova'?",
+      "odgovori": {
+        "a": "C.S. Lewis",
+        "b": "J.R.R. Tolkien",
+        "c": "George R.R. Martin"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 75,
+      "pitanje": "Koliko je nota u muzičkoj skali?",
+      "odgovori": {
+        "a": "5",
+        "b": "6",
+        "c": "7"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 76,
+      "pitanje": "Koja je najgustlje naseljena zemlja na svetu?",
+      "odgovori": {
+        "a": "Singapur",
+        "b": "Monako",
+        "c": "Hong Kong"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 77,
+      "pitanje": "Ko je bio prvi predsednik SAD?",
+      "odgovori": {
+        "a": "Thomas Jefferson",
+        "b": "John Adams",
+        "c": "George Washington"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 78,
+      "pitanje": "Koliko je stupnjeva u krugu?",
+      "odgovori": {
+        "a": "180",
+        "b": "270",
+        "c": "360"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 79,
+      "pitanje": "Koja je najveća džamija na svetu?",
+      "odgovori": {
+        "a": "Plava džamija",
+        "b": "Velika džamija u Meki",
+        "c": "Al-Aqsa"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 80,
+      "pitanje": "Ko je komponovao 'Lakokrilni valcer'?",
+      "odgovori": {
+        "a": "Johann Strauss II",
+        "b": "Frederic Chopin",
+        "c": "Franz Liszt"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 81,
+      "pitanje": "Koliko je igrača u košarkaškoj ekipi na terenu?",
+      "odgovori": {
+        "a": "4",
+        "b": "5",
+        "c": "6"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 82,
+      "pitanje": "Koja je najdugotrajnija imperija u istoriji?",
+      "odgovori": {
+        "a": "Rimsko carstvo",
+        "b": "Osmansko carstvo",
+        "c": "Vizantijsko carstvo"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 83,
+      "pitanje": "U kojoj godini je osnovana Ujedinjene nacije?",
+      "odgovori": {
+        "a": "1943",
+        "b": "1944",
+        "c": "1945"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 84,
+      "pitanje": "Koliko ima crnih polja na šahovskoj tabli?",
+      "odgovori": {
+        "a": "30",
+        "b": "32",
+        "c": "34"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 85,
+      "pitanje": "Ko je napisao 'Mobi Dik'?",
+      "odgovori": {
+        "a": "Herman Melville",
+        "b": "Ernest Hemingway",
+        "c": "Mark Twain"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 86,
+      "pitanje": "Koliko je srce ima hobotnica?",
+      "odgovori": {
+        "a": "1",
+        "b": "2",
+        "c": "3"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 87,
+      "pitanje": "Koja je najduža granica između dve zemlje?",
+      "odgovori": {
+        "a": "SAD-Kanada",
+        "b": "Rusija-Kazahstan",
+        "c": "Argentina-Čile"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 88,
+      "pitanje": "Ko je naslikao 'Poslednju večeru'?",
+      "odgovori": {
+        "a": "Michelangelo",
+        "b": "Leonardo da Vinci",
+        "c": "Rafael"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 89,
+      "pitanje": "Koliko je stupnjeva u trouglu?",
+      "odgovori": {
+        "a": "90",
+        "b": "120",
+        "c": "180"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 90,
+      "pitanje": "Koja je najstarija poznata civilizacija?",
+      "odgovori": {
+        "a": "Egipat",
+        "b": "Mesopotamija",
+        "c": "Ind"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 91,
+      "pitanje": "Ko je izumeo radio?",
+      "odgovori": {
+        "a": "Nikola Tesla",
+        "b": "Guglielmo Marconi",
+        "c": "Thomas Edison"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 92,
+      "pitanje": "Koliko je čula kod ljudi?",
+      "odgovori": {
+        "a": "4",
+        "b": "5",
+        "c": "6"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 93,
+      "pitanje": "Koja je najduža granica u Evropi?",
+      "odgovori": {
+        "a": "Francuska-Španija",
+        "b": "Rusija-Ukrajina",
+        "c": "Nemačka-Austrija"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 94,
+      "pitanje": "Ko je napisao 'Starac i more'?",
+      "odgovori": {
+        "a": "F. Scott Fitzgerald",
+        "b": "Ernest Hemingway",
+        "c": "William Faulkner"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 95,
+      "pitanje": "Koliko je satelita oko Marsa?",
+      "odgovori": {
+        "a": "0",
+        "b": "1",
+        "c": "2"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 96,
+      "pitanje": "Koja je najveća pustinja u Aziji?",
+      "odgovori": {
+        "a": "Gobi",
+        "b": "Karakum",
+        "c": "Taklamakan"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 97,
+      "pitanje": "Ko je režirao 'Titanik'?",
+      "odgovori": {
+        "a": "Steven Spielberg",
+        "b": "James Cameron",
+        "c": "Peter Jackson"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 98,
+      "pitanje": "Koliko je komora u ljudskom srcu?",
+      "odgovori": {
+        "a": "2",
+        "b": "3",
+        "c": "4"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 99,
+      "pitanje": "Koja je najviša građevina na svetu?",
+      "odgovori": {
+        "a": "Taipei 101",
+        "b": "Shanghai Tower",
+        "c": "Burj Khalifa"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 100,
+      "pitanje": "Ko je komponovao 'Labuđe jezero'?",
+      "odgovori": {
+        "a": "Mozart",
+        "b": "Chopin",
+        "c": "Čajkovski"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 101,
+      "pitanje": "Koliko je kontinenata ima u svom imenu slovo 'A'?",
+      "odgovori": {
+        "a": "4",
+        "b": "5",
+        "c": "6"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 102,
+      "pitanje": "Koja je najpoznatija piramida u Egiptu?",
+      "odgovori": {
+        "a": "Piramida u Sakkari",
+        "b": "Keopsova piramida",
+        "c": "Džoserova piramida"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 103,
+      "pitanje": "Ko je napisao 'Anin dnevnik'?",
+      "odgovori": {
+        "a": "Anne Frank",
+        "b": "Helen Keller",
+        "c": "Emily Dickinson"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 104,
+      "pitanje": "Koliko je oka kod pčele?",
+      "odgovori": {
+        "a": "2",
+        "b": "3",
+        "c": "5"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 105,
+      "pitanje": "Koja je najpoznatija opera Verdia?",
+      "odgovori": {
+        "a": "La Traviata",
+        "b": "Rigoletto",
+        "c": "Aida"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 106,
+      "pitanje": "U kojoj godini je bio Apollo 11 sleteo na Mesec?",
+      "odgovori": {
+        "a": "1967",
+        "b": "1968",
+        "c": "1969"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 107,
+      "pitanje": "Koliko je rebara kod čoveka?",
+      "odgovori": {
+        "a": "20",
+        "b": "22",
+        "c": "24"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 108,
+      "pitanje": "Koja je najdugotrajnija dinastija u Kini?",
+      "odgovori": {
+        "a": "Ming",
+        "b": "Tang",
+        "c": "Zhou"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 109,
+      "pitanje": "Ko je napisao 'Don Kihot'?",
+      "odgovori": {
+        "a": "Miguel de Cervantes",
+        "b": "Federico García Lorca",
+        "c": "Gabriel García Márquez"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 110,
+      "pitanje": "Koliko je kvadrata na šahovskoj tabli?",
+      "odgovori": {
+        "a": "48",
+        "b": "52",
+        "c": "64"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 111,
+      "pitanje": "Koja je najpoznatija slika Edvarda Muncha?",
+      "odgovori": {
+        "a": "Krik",
+        "b": "Madonna",
+        "c": "Vampir"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 112,
+      "pitanje": "Ko je izumeo dinamit?",
+      "odgovori": {
+        "a": "Marie Curie",
+        "b": "Alfred Nobel",
+        "c": "Thomas Edison"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 113,
+      "pitanje": "Koliko je crvenih polja na Monopoly tabli?",
+      "odgovori": {
+        "a": "3",
+        "b": "4",
+        "c": "6"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 114,
+      "pitanje": "Koja je najduža reka u Africi?",
+      "odgovori": {
+        "a": "Kongo",
+        "b": "Niger",
+        "c": "Zambezi"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 115,
+      "pitanje": "Ko je napisao 'Velikog Getsbija'?",
+      "odgovori": {
+        "a": "Ernest Hemingway",
+        "b": "F. Scott Fitzgerald",
+        "c": "William Faulkner"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 116,
+      "pitanje": "Koliko je figura u šahu na početku igre?",
+      "odgovori": {
+        "a": "16",
+        "b": "24",
+        "c": "32"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 117,
+      "pitanje": "Koja je najveća votka u svetu po površini?",
+      "odgovori": {
+        "a": "Kaspijsko jezero",
+        "b": "Bajkalsko jezero",
+        "c": "Superiorsko jezero"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 118,
+      "pitanje": "Ko je naslikao 'Rođenje Venere'?",
+      "odgovori": {
+        "a": "Leonardo da Vinci",
+        "b": "Sandro Botticelli",
+        "c": "Rafael"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 119,
+      "pitanje": "Koliko je prstiju na jednoj ruci?",
+      "odgovori": {
+        "a": "4",
+        "b": "5",
+        "c": "6"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 120,
+      "pitanje": "Koja je najviša planina u Africi?",
+      "odgovori": {
+        "a": "Mont Kenya",
+        "b": "Kilimandžaro",
+        "c": "Ruwenzori"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 121,
+      "pitanje": "Ko je napisao 'Sto godina samoće'?",
+      "odgovori": {
+        "a": "Pablo Neruda",
+        "b": "Gabriel García Márquez",
+        "c": "Jorge Luis Borges"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 122,
+      "pitanje": "Koliko je Nobelovih nagrada?",
+      "odgovori": {
+        "a": "4",
+        "b": "5",
+        "c": "6"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 123,
+      "pitanje": "Koja je najstarija religija na svetu?",
+      "odgovori": {
+        "a": "Budizam",
+        "b": "Judaizam",
+        "c": "Hinduizam"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 124,
+      "pitanje": "Ko je režirao 'Pulp Fiction'?",
+      "odgovori": {
+        "a": "Martin Scorsese",
+        "b": "Quentin Tarantino",
+        "c": "Steven Spielberg"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 125,
+      "pitanje": "Koliko je pari nogah kod stonoge?",
+      "odgovori": {
+        "a": "50",
+        "b": "100",
+        "c": "Zavisi od vrste"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 126,
+      "pitanje": "Koja je najveća pustinja u Australiji?",
+      "odgovori": {
+        "a": "Velika Viktorijina pustinja",
+        "b": "Velika Peščana pustinja",
+        "c": "Tanami"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 127,
+      "pitanje": "Ko je komponovao 'Četiri godišnja doba'?",
+      "odgovori": {
+        "a": "Bach",
+        "b": "Handel",
+        "c": "Vivaldi"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 128,
+      "pitanje": "Koliko je meseci ima samo 30 dana?",
+      "odgovori": {
+        "a": "3",
+        "b": "4",
+        "c": "5"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 129,
+      "pitanje": "Koja je najveća pustinja u Severnoj Americi?",
+      "odgovori": {
+        "a": "Mojave",
+        "b": "Sonora",
+        "c": "Chihuahua"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 130,
+      "pitanje": "Ko je napisao 'Čarobnjak iz Oza'?",
+      "odgovori": {
+        "a": "L. Frank Baum",
+        "b": "Lewis Carroll",
+        "c": "Roald Dahl"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 131,
+      "pitanje": "Koliko je igrača u odbojkaškoj ekipi?",
+      "odgovori": {
+        "a": "5",
+        "b": "6",
+        "c": "7"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 132,
+      "pitanje": "Koja je najpoznatija slika Salvadora Dalija?",
+      "odgovori": {
+        "a": "Postojanost sećanja",
+        "b": "Slonovi",
+        "c": "Metamorfoza Narcisa"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 133,
+      "pitanje": "Ko je prvi čovek u svemiru?",
+      "odgovori": {
+        "a": "Neil Armstrong",
+        "b": "Yuri Gagarin",
+        "c": "Alan Shepard"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 134,
+      "pitanje": "Koliko je strana kod pravougaonika?",
+      "odgovori": {
+        "a": "3",
+        "b": "4",
+        "c": "5"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 135,
+      "pitanje": "Koja je najpoznatija slika Gustava Klimta?",
+      "odgovori": {
+        "a": "Poljubac",
+        "b": "Judith",
+        "c": "Danae"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 136,
+      "pitanje": "Ko je napisao 'Alisa u zemlji čuda'?",
+      "odgovori": {
+        "a": "Charles Dickens",
+        "b": "Lewis Carroll",
+        "c": "Oscar Wilde"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 137,
+      "pitanje": "Koliko je svjetskih oceana?",
+      "odgovori": {
+        "a": "3",
+        "b": "4",
+        "c": "5"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 138,
+      "pitanje": "Koja je najpoznatija reka u Italiji?",
+      "odgovori": {
+        "a": "Pad",
+        "b": "Arno",
+        "c": "Tiber"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 139,
+      "pitanje": "Ko je naslikao 'Stvaranje Adama'?",
+      "odgovori": {
+        "a": "Leonardo da Vinci",
+        "b": "Rafael",
+        "c": "Michelangelo"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 140,
+      "pitanje": "Koliko je figura u karti špila?",
+      "odgovori": {
+        "a": "8",
+        "b": "12",
+        "c": "16"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 141,
+      "pitanje": "Koja je najpoznatija opera Mozarta?",
+      "odgovori": {
+        "a": "Don Giovanni",
+        "b": "Čarobna frula",
+        "c": "Figarova ženidba"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 142,
+      "pitanje": "Ko je izumeo parnу mašinu?",
+      "odgovori": {
+        "a": "James Watt",
+        "b": "George Stephenson",
+        "c": "Thomas Newcomen"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 143,
+      "pitanje": "Koliko je talijera (bodova) u američkom fudbalu za touchdown?",
+      "odgovori": {
+        "a": "3",
+        "b": "4",
+        "c": "6"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 144,
+      "pitanje": "Koja je najpoznatija planina u Japanu?",
+      "odgovori": {
+        "a": "Fuji",
+        "b": "Kita",
+        "c": "Yari"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 145,
+      "pitanje": "Ko je napisao 'Na putu'?",
+      "odgovori": {
+        "a": "Jack Kerouac",
+        "b": "Allen Ginsberg",
+        "c": "William S. Burroughs"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 146,
+      "pitanje": "Koliko je delova u trilogiji?",
+      "odgovori": {
+        "a": "2",
+        "b": "3",
+        "c": "4"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 147,
+      "pitanje": "Koja je najpoznatija kraljica Egipta?",
+      "odgovori": {
+        "a": "Hatšepsut",
+        "b": "Nefertiti",
+        "c": "Kleopatra"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 148,
+      "pitanje": "Ko je režirao 'Zvezdane staze' (Star Wars)?",
+      "odgovori": {
+        "a": "Steven Spielberg",
+        "b": "George Lucas",
+        "c": "James Cameron"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 149,
+      "pitanje": "Koliko je kilograma u jednoj toni?",
+      "odgovori": {
+        "a": "100",
+        "b": "500",
+        "c": "1000"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 150,
+      "pitanje": "Koja je najpoznatija slika Rembrandta?",
+      "odgovori": {
+        "a": "Noćna straža",
+        "b": "Danae",
+        "c": "Powrót marnotrawnego syna"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 151,
+      "pitanje": "Ko je napisao 'Proces'?",
+      "odgovori": {
+        "a": "Franz Kafka",
+        "b": "Albert Camus",
+        "c": "Jean-Paul Sartre"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 152,
+      "pitanje": "Koliko je članova u bendu The Beatles?",
+      "odgovori": {
+        "a": "3",
+        "b": "4",
+        "c": "5"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 153,
+      "pitanje": "Koja je najpoznatija vodopada u Severnoj Americi?",
+      "odgovori": {
+        "a": "Yosemite",
+        "b": "Niagara",
+        "c": "Yellowstone"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 154,
+      "pitanje": "Ko je komponovao 'Rekviem'?",
+      "odgovori": {
+        "a": "Bach",
+        "b": "Mozart",
+        "c": "Beethoven"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 155,
+      "pitanje": "Koliko je prstiju na obe ruke zajedno?",
+      "odgovori": {
+        "a": "8",
+        "b": "10",
+        "c": "12"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 156,
+      "pitanje": "Koja je najpoznatija reka u Nemačkoj?",
+      "odgovori": {
+        "a": "Rajna",
+        "b": "Dunav",
+        "c": "Elba"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 157,
+      "pitanje": "Ko je napisao 'Ubistvo na Orient ekspresu'?",
+      "odgovori": {
+        "a": "Arthur Conan Doyle",
+        "b": "Agatha Christie",
+        "c": "Dorothy L. Sayers"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 158,
+      "pitanje": "Koliko je vremona za半-time u fudbalu?",
+      "odgovori": {
+        "a": "10 minuta",
+        "b": "15 minuta",
+        "c": "20 minuta"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 159,
+      "pitanje": "Koja je najpoznatija piramida u Meksiku?",
+      "odgovori": {
+        "a": "Chichen Itza",
+        "b": "Teotihuacan",
+        "c": "Palenque"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 160,
+      "pitanje": "Ko je naslikao 'Suncokrete'?",
+      "odgovori": {
+        "a": "Claude Monet",
+        "b": "Vincent van Gogh",
+        "c": "Paul Gauguin"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 161,
+      "pitanje": "Koliko je sedmica u godini?",
+      "odgovori": {
+        "a": "50",
+        "b": "51",
+        "c": "52"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 162,
+      "pitanje": "Koja je najduža reka u Aziji?",
+      "odgovori": {
+        "a": "Ganga",
+        "b": "Mekong",
+        "c": "Jangce"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 163,
+      "pitanje": "Ko je napisao 'Uliks'?",
+      "odgovori": {
+        "a": "James Joyce",
+        "b": "Virginia Woolf",
+        "c": "T.S. Eliot"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 164,
+      "pitanje": "Koliko je poena vredan gol u hokeju?",
+      "odgovori": {
+        "a": "1",
+        "b": "2",
+        "c": "3"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 165,
+      "pitanje": "Koja je najpoznatija plaža u Brazilu?",
+      "odgovori": {
+        "a": "Ipanema",
+        "b": "Copacabana",
+        "c": "Leblon"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 166,
+      "pitanje": "Ko je komponovao 'Mesečevu sonatu'?",
+      "odgovori": {
+        "a": "Mozart",
+        "b": "Beethoven",
+        "c": "Chopin"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 167,
+      "pitanje": "Koliko je stepeni fahrenhajta u 0 stepeni celzijusa?",
+      "odgovori": {
+        "a": "0",
+        "b": "16",
+        "c": "32"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 168,
+      "pitanje": "Koja je najpoznatija knjiga Ernesta Hemingveja?",
+      "odgovori": {
+        "a": "Zbogom oružje",
+        "b": "Za kim zvono zvoni",
+        "c": "Starac i more"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 169,
+      "pitanje": "Ko je režirao 'Peščani sat' (The Shawshank Redemption)?",
+      "odgovori": {
+        "a": "Frank Darabont",
+        "b": "Steven Spielberg",
+        "c": "Clint Eastwood"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 170,
+      "pitanje": "Koliko je država u Europskoj uniji?",
+      "odgovori": {
+        "a": "25",
+        "b": "27",
+        "c": "29"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 171,
+      "pitanje": "Koja je najpoznatija opera Puccinija?",
+      "odgovori": {
+        "a": "Tosca",
+        "b": "La Bohème",
+        "c": "Madama Butterfly"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 172,
+      "pitanje": "Ko je napisao 'Divlja patka'?",
+      "odgovori": {
+        "a": "Henrik Ibsen",
+        "b": "August Strindberg",
+        "c": "Anton Čehov"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 173,
+      "pitanje": "Koliko je minuta u jednom danu?",
+      "odgovori": {
+        "a": "1200",
+        "b": "1440",
+        "c": "1680"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 174,
+      "pitanje": "Koja je najpoznatija građevina u Indiji?",
+      "odgovori": {
+        "a": "Crveni fort",
+        "b": "Taj Mahal",
+        "c": "Hawa Mahal"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 175,
+      "pitanje": "Ko je naslikao 'Devojku sa bisernom minđušom'?",
+      "odgovori": {
+        "a": "Rembrandt",
+        "b": "Johannes Vermeer",
+        "c": "Frans Hals"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 176,
+      "pitanje": "Koliko je sati u jednoj nedelji?",
+      "odgovori": {
+        "a": "148",
+        "b": "156",
+        "c": "168"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 177,
+      "pitanje": "Koja je najviša planina u Južnoj Americi?",
+      "odgovori": {
+        "a": "Chimborazo",
+        "b": "Huascarán",
+        "c": "Aconcagua"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 178,
+      "pitanje": "Ko je napisao 'Čovek bez svojstava'?",
+      "odgovori": {
+        "a": "Thomas Mann",
+        "b": "Hermann Hesse",
+        "c": "Robert Musil"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 179,
+      "pitanje": "Koliko je metara u jednom kilometru?",
+      "odgovori": {
+        "a": "100",
+        "b": "500",
+        "c": "1000"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 180,
+      "pitanje": "Koja je najpoznatija slika Caravaggia?",
+      "odgovori": {
+        "a": "Poziv svetog Mateje",
+        "b": "Bacchus",
+        "c": "Judith ubija Holoferna"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 181,
+      "pitanje": "Ko je komponovao 'Karmen'?",
+      "odgovori": {
+        "a": "Verdi",
+        "b": "Puccini",
+        "c": "Bizet"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 182,
+      "pitanje": "Koliko je karata boje (suit) u špilu?",
+      "odgovori": {
+        "a": "2",
+        "b": "3",
+        "c": "4"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 183,
+      "pitanje": "Koja je najpoznatija reka u Španiji?",
+      "odgovori": {
+        "a": "Ebro",
+        "b": "Tejo",
+        "c": "Gvadalkvivir"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 184,
+      "pitanje": "Ko je napisao 'Ime ruže'?",
+      "odgovori": {
+        "a": "Italo Calvino",
+        "b": "Umberto Eco",
+        "c": "Alberto Moravia"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 185,
+      "pitanje": "Koliko je igrača u ragbi ekipi?",
+      "odgovori": {
+        "a": "11",
+        "b": "13",
+        "c": "15"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 186,
+      "pitanje": "Koja je najpoznatija slika Frida Kahlo?",
+      "odgovori": {
+        "a": "Dva Fride",
+        "b": "Slomljena kolona",
+        "c": "Henry Ford bolnica"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 187,
+      "pitanje": "Ko je režirao 'Građanin Kejn'?",
+      "odgovori": {
+        "a": "Alfred Hitchcock",
+        "b": "Orson Welles",
+        "c": "John Ford"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 188,
+      "pitanje": "Koliko je strana kod šestougaonika?",
+      "odgovori": {
+        "a": "4",
+        "b": "5",
+        "c": "6"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 189,
+      "pitanje": "Koja je najpoznatija vodopada u Africi?",
+      "odgovori": {
+        "a": "Viktorijini vodopadi",
+        "b": "Tugela",
+        "c": "Kalambo"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 190,
+      "pitanje": "Ko je napisao 'Grabljivica'?",
+      "odgovori": {
+        "a": "Edgar Allan Poe",
+        "b": "H.P. Lovecraft",
+        "c": "Mary Shelley"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 191,
+      "pitanje": "Koliko je pari krila kod pčele?",
+      "odgovori": {
+        "a": "1",
+        "b": "2",
+        "c": "3"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 192,
+      "pitanje": "Koja je najpoznatija knjiga Charlesa Dickensa?",
+      "odgovori": {
+        "a": "Oliver Twist",
+        "b": "David Copperfield",
+        "c": "Velika očekivanja"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 193,
+      "pitanje": "Ko je komponovao 'Bolerо'?",
+      "odgovori": {
+        "a": "Debussy",
+        "b": "Ravel",
+        "c": "Satie"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 194,
+      "pitanje": "Koliko je centimetara u jednom metru?",
+      "odgovori": {
+        "a": "10",
+        "b": "50",
+        "c": "100"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 195,
+      "pitanje": "Koja je najpoznatija grčka grčka bog?",
+      "odgovori": {
+        "a": "Hera",
+        "b": "Atina",
+        "c": "Zeus"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 196,
+      "pitanje": "Ko je naslikao 'Američki gotik'?",
+      "odgovori": {
+        "a": "Edward Hopper",
+        "b": "Grant Wood",
+        "c": "Georgia O'Keeffe"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 197,
+      "pitanje": "Koliko je oktava kod klavira?",
+      "odgovori": {
+        "a": "5",
+        "b": "6",
+        "c": "7"
+      },
+      "tacan": "c"
+    },
+    {
+      "id": 198,
+      "pitanje": "Koja je najpoznatija reka u Francuskoj?",
+      "odgovori": {
+        "a": "Sena",
+        "b": "Loara",
+        "c": "Rona"
+      },
+      "tacan": "a"
+    },
+    {
+      "id": 199,
+      "pitanje": "Ko je napisao 'Dečaka u prugastoj pidžami'?",
+      "odgovori": {
+        "a": "Markus Zusak",
+        "b": "John Boyne",
+        "c": "Michael Morpurgo"
+      },
+      "tacan": "b"
+    },
+    {
+      "id": 200,
+      "pitanje": "Koliko je nota u akordu (minimum)?",
+      "odgovori": {
+        "a": "2",
+        "b": "3",
+        "c": "4"
+      },
+      "tacan": "b"
+    }
+  ]
+}

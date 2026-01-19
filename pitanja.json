@@ -1,0 +1,72 @@
+[
+  {
+    "pitanje": "Glavni grad Srbije?",
+    "a": "Beograd",
+    "b": "Novi Sad",
+    "c": "Niš",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "Koliko planeta ima u Sunčevom sistemu?",
+    "a": "7",
+    "b": "8",
+    "c": "9",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Ko je napisao 'Na Drini ćuprija'?",
+    "a": "Ivo Andrić",
+    "b": "Danilo Kiš",
+    "c": "Meša Selimović",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "Koja je najduža rijeka u Srbiji?",
+    "a": "Sava",
+    "b": "Dunav",
+    "c": "Morava",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "U kojoj godini je Srbija postala nezavisna od Turske?",
+    "a": "1804",
+    "b": "1835",
+    "c": "1878",
+    "tacan": "c"
+  },
+  {
+    "pitanje": "Koliko kontinenata ima na Zemlji?",
+    "a": "5",
+    "b": "6",
+    "c": "7",
+    "tacan": "c"
+  },
+  {
+    "pitanje": "Ko je bio prvi čovjek na Mjesecu?",
+    "a": "Neil Armstrong",
+    "b": "Buzz Aldrin",
+    "c": "Yuri Gagarin",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "Koji hemijski element ima oznaku O?",
+    "a": "Ugljenika",
+    "b": "Kiseonik",
+    "c": "Olovro",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Koji je najveći okean na svijetu?",
+    "a": "Atlantski",
+    "b": "Indijski",
+    "c": "Tihi",
+    "tacan": "c"
+  },
+  {
+    "pitanje": "U kojoj godini je osnovana UN?",
+    "a": "1945",
+    "b": "1918",
+    "c": "1950",
+    "tacan": "a"
+  }
+]

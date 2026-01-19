@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Igra 1 - Brzo Brojanje</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="play-page">
+    <div id="game-screen">
+        <div class="game1-container">
+            <div class="timer-display">
+                <span id="timer">60</span>
+            </div>
+            <div class="score-display">
+                <p>Poeni: <span id="score">0</span></p>
+            </div>
+            <div class="instructions">
+                <p id="instruction-text">Pritisni <strong>N</strong> za početak</p>
+            </div>
+        </div>
+
+        <!-- End game overlay -->
+        <div id="endgame-overlay" style="display: none;">
+            <div class="endgame-content">
+                <h1>🎉 IGRA ZAVRŠENA! 🎉</h1>
+                <div class="final-scoreboard">
+                    <div class="final-score">
+                        <span class="label">UKUPNO POENA</span>
+                        <span class="value" id="final-score">0</span>
+                    </div>
+                </div>
+                <p class="endgame-message">Pritisni <strong>N</strong> za povratak na meni</p>
+            </div>
+        </div>
+    </div>
+
+    <style>
+        .game1-container {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .timer-display {
+            margin-bottom: 40px;
+        }
+
+        #timer {
+            font-size: 20rem;
+            font-weight: bold;
+            color: #f5c542;
+            text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.5);
+            display: block;
+            animation: pulse 2s infinite;
+        }
+
+        .score-display {
+            margin-bottom: 60px;
+        }
+
+        .score-display p {
+            font-size: 3rem;
+            font-weight: bold;
+        }
+
+        #score {
+            color: #51cf66;
+            font-size: 4rem;
+        }
+
+        .instructions {
+            font-size: 2rem;
+            opacity: 0.9;
+        }
+
+        .instructions strong {
+            color: #f5c542;
+            font-size: 2.5rem;
+        }
+
+        .endgame-message {
+            margin-top: 40px;
+            font-size: 1.8rem;
+            opacity: 0.9;
+        }
+
+        .endgame-message strong {
+            color: #f5c542;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        @media (max-width: 768px) {
+            #timer {
+                font-size: 8rem;
+            }
+
+            .score-display p {
+                font-size: 2rem;
+            }
+
+            #score {
+                font-size: 3rem;
+            }
+
+            .instructions {
+                font-size: 1.5rem;
+            }
+
+            .instructions strong {
+                font-size: 2rem;
+            }
+        }
+    </style>
+
+    <script>
+        let timer = 60;
+        let score = 0;
+        let gameActive = false;
+        let gameStarted = false;
+        let timerInterval = null;
+
+        // Muzika u pozadini
+        const backgroundMusic = new Audio('game_one_soundtrack.mp3');
+        backgroundMusic.loop = true;
+        backgroundMusic.volume = 0;
+
+        const timerEl = document.getElementById('timer');
+        const scoreEl = document.getElementById('score');
+        const instructionEl = document.getElementById('instruction-text');
+        const endgameOverlay = document.getElementById('endgame-overlay');
+        const finalScoreEl = document.getElementById('final-score');
+
+        document.addEventListener('keydown', (e) => {
+            const key = e.key.toLowerCase();
+
+            // Ako je igra završena, pritisni N za povratak
+            if (!gameActive && gameStarted) {
+                if (key === 'n') {
+                    fadeOutMusic(() => {
+                        window.location.href = 'play.html';
+                    });
+                }
+                return;
+            }
+
+            // Započni igru pritiskom na N
+            if (!gameStarted && key === 'n') {
+                startGame();
+            }
+
+            // Dodaj poen pritiskom na M (samo dok je igra aktivna)
+            if (gameActive && key === 'm') {
+                score++;
+                scoreEl.textContent = score;
+            }
+        });
+
+        function startGame() {
+            gameStarted = true;
+            gameActive = true;
+            instructionEl.textContent = 'Pritisni M za poene!';
+            
+            // Pokreni muziku sa fade in efektom
+            fadeInMusic();
+
+            timerInterval = setInterval(() => {
+                timer--;
+                timerEl.textContent = timer;
+
+                if (timer <= 0) {
+                    endGame();
+                }
+            }, 1000);
+        }
+
+        function endGame() {
+            clearInterval(timerInterval);
+            gameActive = false;
+            finalScoreEl.textContent = score;
+            endgameOverlay.style.display = 'flex';
+        }
+
+        // Fade in funkcija za muziku
+        function fadeInMusic() {
+            backgroundMusic.volume = 0;
+            backgroundMusic.play().catch(e => console.log('Audio play prevented:', e));
+            
+            let fadeInInterval = setInterval(() => {
+                if (backgroundMusic.volume < 0.5) {
+                    backgroundMusic.volume = Math.min(backgroundMusic.volume + 0.05, 0.5);
+                } else {
+                    clearInterval(fadeInInterval);
+                }
+            }, 100);
+        }
+
+        // Fade out funkcija za muziku
+        function fadeOutMusic(callback) {
+            let fadeOutInterval = setInterval(() => {
+                if (backgroundMusic.volume > 0.05) {
+                    backgroundMusic.volume = Math.max(backgroundMusic.volume - 0.05, 0);
+                } else {
+                    backgroundMusic.volume = 0;
+                    backgroundMusic.pause();
+                    clearInterval(fadeOutInterval);
+                    if (callback) callback();
+                }
+            }, 100);
+        }
+    </script>
+</body>
+</html>

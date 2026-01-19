@@ -1,0 +1,653 @@
+[
+  {
+    "pitanje": "Koja je hemijska formula za sulfatnu kiselinu?",
+    "a": "H2SO4",
+    "b": "H2SO3",
+    "c": "H2S2O7",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "U kojoj godini je pala Konstantinopolja pod osmanske Turke?",
+    "a": "1453",
+    "b": "1492",
+    "c": "1389",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "Ko je napisao 'Zločin i kaznu'?",
+    "a": "Lav Tolstoj",
+    "b": "Fjodor Dostojevski",
+    "c": "Anton Čehov",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Koja je brzina svjetlosti u vakuumu?",
+    "a": "299,792 km/s",
+    "b": "300,000 km/s",
+    "c": "299,792,458 m/s",
+    "tacan": "c"
+  },
+  {
+    "pitanje": "Ko je otkrio penicillin?",
+    "a": "Louis Pasteur",
+    "b": "Alexander Fleming",
+    "c": "Robert Koch",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Kolika je Avogadrova konstanta?",
+    "a": "6.022 × 10²³",
+    "b": "6.626 × 10⁻³⁴",
+    "c": "9.109 × 10⁻³¹",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "U kojoj godini je Nikola Tesla rođen?",
+    "a": "1856",
+    "b": "1847",
+    "c": "1865",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "Koja je najdublja tačka na Zemlji?",
+    "a": "Filipinski rov",
+    "b": "Marijanski rov",
+    "c": "Tonganski rov",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Ko je napisao 'Prokletstvo grobova'?",
+    "a": "Isidora Sekulić",
+    "b": "Miloš Crnjanski",
+    "c": "Rastko Petrović",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Koliko amino kiselina čini protein?",
+    "a": "20",
+    "b": "22",
+    "c": "25",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "U kojoj godini je Nobel nagrada prvi put dodeljena?",
+    "a": "1895",
+    "b": "1901",
+    "c": "1905",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Koja je molarna masa vode (H2O)?",
+    "a": "16 g/mol",
+    "b": "18 g/mol",
+    "c": "20 g/mol",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Ko je bio car Rusije tokom Oktobarske revolucije?",
+    "a": "Aleksandar II",
+    "b": "Aleksandar III",
+    "c": "Nikolaj II",
+    "tacan": "c"
+  },
+  {
+    "pitanje": "Koja je najstarija postojeća pisana pravna zbirka?",
+    "a": "Zakonik Ur-Nammua",
+    "b": "Zakonik Hammurabija",
+    "c": "Dvanaest tablica",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "Koliko hromozoma ima ljudska ćelija?",
+    "a": "44",
+    "b": "46",
+    "c": "48",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Ko je osnivač kvantne mehanike?",
+    "a": "Max Planck",
+    "b": "Niels Bohr",
+    "c": "Werner Heisenberg",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "U kojoj godini je proklamovana Drugo srpsko ustanje?",
+    "a": "1815",
+    "b": "1804",
+    "c": "1835",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "Koja je formula za Ajnštajnovu jednačinu energije?",
+    "a": "E = mc",
+    "b": "E = mc²",
+    "c": "E = m²c",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Ko je napisao 'Umetnost rata'?",
+    "a": "Konfučije",
+    "b": "Sun Cu",
+    "c": "Lao Ce",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Koliko je pH vrijednost neutralne vode?",
+    "a": "6",
+    "b": "7",
+    "c": "8",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "U kojoj godini je Martin Luther objavio svojih 95 teza?",
+    "a": "1517",
+    "b": "1520",
+    "c": "1521",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "Koji je poluživot ugljenika-14?",
+    "a": "5,230 godina",
+    "b": "5,730 godina",
+    "c": "6,230 godina",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Ko je bio imperator Rimskog carstva tokom razaranja Pompeje?",
+    "a": "Neron",
+    "b": "Tit",
+    "c": "Vespazijan",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Koja je Planckova konstanta?",
+    "a": "6.626 × 10⁻³⁴ J·s",
+    "b": "1.381 × 10⁻²³ J/K",
+    "c": "9.109 × 10⁻³¹ kg",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "U kojoj godini je potopljen Titanik?",
+    "a": "1910",
+    "b": "1911",
+    "c": "1912",
+    "tacan": "c"
+  },
+  {
+    "pitanje": "Ko je otkrio rendgensko zračenje?",
+    "a": "Wilhelm Röntgen",
+    "b": "Marie Curie",
+    "c": "Henri Becquerel",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "Koliko elektrona ima atom ugljenika?",
+    "a": "4",
+    "b": "6",
+    "c": "12",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Ko je napisao 'Metamorfoze'?",
+    "a": "Vergilije",
+    "b": "Ovidije",
+    "c": "Horacije",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "U kojoj godini je izgrađen Berlinski zid?",
+    "a": "1959",
+    "b": "1961",
+    "c": "1963",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Koja je masa elektrona?",
+    "a": "9.109 × 10⁻³¹ kg",
+    "b": "1.673 × 10⁻²⁷ kg",
+    "c": "1.675 × 10⁻²⁷ kg",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "Ko je bio prvi rimski car?",
+    "a": "Julije Cezar",
+    "b": "August",
+    "c": "Tiberije",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Kolika je temperatura apsolutne nule u Celzijusima?",
+    "a": "-273.15°C",
+    "b": "-273°C",
+    "c": "-270°C",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "U kojoj godini je Vuk Karadžić objavio prvi srpski rječnik?",
+    "a": "1818",
+    "b": "1814",
+    "c": "1822",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "Ko je otkrio struktu DNK?",
+    "a": "Rosalind Franklin",
+    "b": "James Watson i Francis Crick",
+    "c": "Linus Pauling",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Koliko je gravitaciona konstanta?",
+    "a": "6.674 × 10⁻¹¹ N·m²/kg²",
+    "b": "9.807 m/s²",
+    "c": "6.022 × 10²³",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "U kojoj godini je Srbija postala kraljevina?",
+    "a": "1878",
+    "b": "1882",
+    "c": "1903",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Ko je napisao 'Bogumile'?",
+    "a": "Stevan Sremac",
+    "b": "Radoje Domanović",
+    "c": "Petar Kočić",
+    "tacan": "c"
+  },
+  {
+    "pitanje": "Koliko je atomski broj zlata?",
+    "a": "79",
+    "b": "47",
+    "c": "29",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "U kojoj godini je Kolumbo otkrio Ameriku?",
+    "a": "1490",
+    "b": "1492",
+    "c": "1494",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Ko je napisao 'Seobe'?",
+    "a": "Ivo Andrić",
+    "b": "Miloš Crnjanski",
+    "c": "Dobrica Ćosić",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Koliko je broj pi (π) sa dvije decimale?",
+    "a": "3.14",
+    "b": "3.15",
+    "c": "3.16",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "U kojoj godini je poginuo kralj Aleksandar Karađorđević?",
+    "a": "1933",
+    "b": "1934",
+    "c": "1935",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Ko je napisao 'Prokleta avlija'?",
+    "a": "Meša Selimović",
+    "b": "Ivo Andrić",
+    "c": "Danilo Kiš",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Koliko zuba ima odrasli čovjek?",
+    "a": "28",
+    "b": "30",
+    "c": "32",
+    "tacan": "c"
+  },
+  {
+    "pitanje": "U kojoj godini je Gavrilo Princip ubio Franca Ferdinanda?",
+    "a": "1913",
+    "b": "1914",
+    "c": "1915",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Ko je napisao 'Sumnju'?",
+    "a": "Milorad Pavić",
+    "b": "Borislav Pekić",
+    "c": "Danilo Kiš",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Koliko je atomski broj kiseonika?",
+    "a": "6",
+    "b": "8",
+    "c": "10",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "U kojoj godini je bio Berlinski kongres?",
+    "a": "1876",
+    "b": "1878",
+    "c": "1880",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Ko je prvi put izračunao obim Zemlje?",
+    "a": "Pitagora",
+    "b": "Eratosten",
+    "c": "Aristotel",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Kolika je tačka ključanja vode na Kelvinu?",
+    "a": "273.15 K",
+    "b": "373.15 K",
+    "c": "473.15 K",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "U kojoj godini je osnovana Matica srpska?",
+    "a": "1826",
+    "b": "1847",
+    "c": "1864",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Ko je napisao 'Hasanaginicu'?",
+    "a": "Nepoznati autor",
+    "b": "Vuk Karadžić",
+    "c": "Filip Višnjić",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "Koliko kostiju ima ljudski skelet?",
+    "a": "196",
+    "b": "206",
+    "c": "216",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "U kojoj godini je proglašena SFR Jugoslavija?",
+    "a": "1943",
+    "b": "1945",
+    "c": "1946",
+    "tacan": "c"
+  },
+  {
+    "pitanje": "Ko je napisao 'Hazarski rečnik'?",
+    "a": "Danilo Kiš",
+    "b": "Milorad Pavić",
+    "c": "Borislav Pekić",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Koliko je period poluraspadanja plutonijuma-239?",
+    "a": "24,110 godina",
+    "b": "24,210 godina",
+    "c": "24,310 godina",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "U kojoj godini je Petar II Petrović Njegoš postao vladika?",
+    "a": "1830",
+    "b": "1831",
+    "c": "1832",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Ko je napisao 'Baštu Sljezove boje'?",
+    "a": "Branislav Nušić",
+    "b": "Dobrica Ćosić",
+    "c": "Branko Ćopić",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Kolika je masa protona?",
+    "a": "1.672 × 10⁻²⁷ kg",
+    "b": "1.673 × 10⁻²⁷ kg",
+    "c": "9.109 × 10⁻³¹ kg",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "U kojoj godini je osnovana Srpska akademija nauka i umetnosti?",
+    "a": "1841",
+    "b": "1886",
+    "c": "1892",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Ko je napisao 'Derviš i smrt'?",
+    "a": "Ivo Andrić",
+    "b": "Meša Selimović",
+    "c": "Dobrica Ćosić",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Koliko je atomska masa ugljenika-12?",
+    "a": "12.000 u",
+    "b": "12.011 u",
+    "c": "11.991 u",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "U kojoj godini je Stjepan Dušan krunisan za cara?",
+    "a": "1345",
+    "b": "1346",
+    "c": "1347",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Ko je napisao 'Koštanu'?",
+    "a": "Borisav Stanković",
+    "b": "Stevan Sremac",
+    "c": "Branislav Nušić",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "Koliko je električna konstanta vakuuma?",
+    "a": "8.854 × 10⁻¹² F/m",
+    "b": "9.109 × 10⁻³¹ F/m",
+    "c": "1.602 × 10⁻¹⁹ F/m",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "U kojoj godini je bila bitka na Marici?",
+    "a": "1371",
+    "b": "1389",
+    "c": "1459",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "Ko je napisao 'Tvrđavu'?",
+    "a": "Meša Selimović",
+    "b": "Ivo Andrić",
+    "c": "Danilo Kiš",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "Koliko je Boltzmannova konstanta?",
+    "a": "1.381 × 10⁻²³ J/K",
+    "b": "6.626 × 10⁻³⁴ J/K",
+    "c": "8.314 J/(mol·K)",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "U kojoj godini je pao Smederevski grad?",
+    "a": "1458",
+    "b": "1459",
+    "c": "1460",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Ko je napisao 'Gorski vijenac'?",
+    "a": "Petar Petrović Njegoš",
+    "b": "Vuk Karadžić",
+    "c": "Branko Radičević",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "Koliko je napon elementa standardne vodikove elektrode?",
+    "a": "0.00 V",
+    "b": "1.00 V",
+    "c": "-1.00 V",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "U kojoj godini je bila bitka na Čegru?",
+    "a": "1809",
+    "b": "1813",
+    "c": "1815",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Ko je napisao 'Pokošeno polje'?",
+    "a": "Miloš Crnjanski",
+    "b": "Branko Ćopić",
+    "c": "Dobrica Ćosić",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Koliko je atomski broj urana?",
+    "a": "90",
+    "b": "92",
+    "c": "94",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "U kojoj godini je Dositej Obradović osnovao Veliku školu?",
+    "a": "1808",
+    "b": "1809",
+    "c": "1810",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "Ko je napisao 'Nečista krv'?",
+    "a": "Stevan Sremac",
+    "b": "Borisav Stanković",
+    "c": "Radoje Domanović",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Koliko je napon elementarne naelektrisanja?",
+    "a": "1.602 × 10⁻¹⁹ C",
+    "b": "9.109 × 10⁻³¹ C",
+    "c": "1.673 × 10⁻²⁷ C",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "U kojoj godini je bio Prvom srpski ustanak?",
+    "a": "1802",
+    "b": "1804",
+    "c": "1806",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Ko je napisao 'Dečake Pavlove ulice'?",
+    "a": "Borisav Stanković",
+    "b": "Branislav Nušić",
+    "c": "Ferenc Molnar",
+    "tacan": "c"
+  },
+  {
+    "pitanje": "Koliko je univerzalna gasna konstanta?",
+    "a": "8.314 J/(mol·K)",
+    "b": "8.854 J/(mol·K)",
+    "c": "6.626 J/(mol·K)",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "U kojoj godini je Karadjordje ubijen?",
+    "a": "1817",
+    "b": "1815",
+    "c": "1813",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "Ko je napisao 'Korene'?",
+    "a": "Danilo Kiš",
+    "b": "Dobrica Ćosić",
+    "c": "Branko Ćopić",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Koliko je standardna atmosfera u paskalima?",
+    "a": "101,325 Pa",
+    "b": "100,000 Pa",
+    "c": "105,000 Pa",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "U kojoj godini je osnovana Prva beogradska gimnazija?",
+    "a": "1836",
+    "b": "1838",
+    "c": "1840",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Ko je napisao 'Pop Ćiru i pop Spiru'?",
+    "a": "Branislav Nušić",
+    "b": "Stevan Sremac",
+    "c": "Radoje Domanović",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Koliko je masa neutrona?",
+    "a": "1.674 × 10⁻²⁷ kg",
+    "b": "1.675 × 10⁻²⁷ kg",
+    "c": "1.673 × 10⁻²⁷ kg",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "U kojoj godini je Mihailo Obrenović ubijen?",
+    "a": "1868",
+    "b": "1867",
+    "c": "1869",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "Ko je napisao 'Put Alije Đerzeleza'?",
+    "a": "Isak Samokovlija",
+    "b": "Meša Selimović",
+    "c": "Skender Kulenović",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "Koliko je Faradayeva konstanta?",
+    "a": "96,485 C/mol",
+    "b": "8,314 C/mol",
+    "c": "1,602 C/mol",
+    "tacan": "a"
+  },
+  {
+    "pitanje": "U kojoj godini je donesen Sretenjski ustav?",
+    "a": "1834",
+    "b": "1835",
+    "c": "1836",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Ko je napisao 'Gospodju'?",
+    "a": "Ivo Andrić",
+    "b": "Miroslav Krleža",
+    "c": "Branislav Nušić",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "Koliko je atomska masa vodika?",
+    "a": "1.007 u",
+    "b": "1.008 u",
+    "c": "1.009 u",
+    "tacan": "b"
+  },
+  {
+    "pitanje": "U kojoj godini je Nemanjina loze osnovala samostalnu srpsku državu?",
+    "a": "1166",
+    "b": "1168",
+    "c": "1170",
+    "tacan": "b"
+  }
+]

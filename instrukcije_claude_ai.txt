@@ -1,0 +1,87 @@
+IGRA 1
+tajmer 1 min
+unos TACNO ili NETACNO
+dobijaju se poeni za tacno
+
+
+IGRA 2
+
+
+
+
+dodaj jos jednu stranicu (igra1.html) koja se izgledati na sledeci nacin:
+
+-na glavnom meniju (play.html) se sada moze birati koja igra se zeli igrati (igra 1, igra 2, igra 3)
+
+-ucitavanjem odgovarajuce igre ucitava se odgovarajuca stranica (igra1.html, igra2.html  - je vec postojeci kod i igra koja se izvrsava  na play.html stranici. ti ga prenesi u taj novi fajl igra2.html, igra3.html)
+
+pravila za IGRA 1 su sledeca:
+
+jedan tacan odgovor, jedan poen
+
+u njoj postoji samo jedan igrac ( IGRAC )
+
+prisutan je tajmer od 1 minut koji odbrojava do 0
+
+pitanja se nasumicno odabiru iz unesenog fajla
+
+nakon sto se odgovori na pitanje, odma se prelazi na drugo bez ikakvih pauza ili cekanja na ulaz
+
+pitanje se moze preskociti pritiskom na taster sa tastature "b"
+
+ulaz se vrsi preko input seta od igraca ( kao iz .js fajla , sa tastature preko tastera)
+
+nakon sto tajmer izbroji do 0, ceka se na ulaz sa tastature na slovo "n" nakon cijeg pritiskanja se ucitava ekran na kome se govori na koliko pitanja je dat tacan odgovor
+
+nakon sto je prikazan ekran sa rezultatima, ceka se na ponovni ulaz tastature sa tastera "n" gdje se prelazi na stranicu play.html i gdje se opet bira IGRA
+
+pravila za IGRA 2 su sledeca:
+
+to je igra koja je vec funkcionalna na play.html stranici. ti je izvadi odatle i prenesi u igra2.html
+
+pravila za IGRA 3 su sledeca:
+
+
+
+STILOVI TREBA DA BUDU ISTI KAO SA style.css
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+RADIM POTPUNU REKONSTRUKCIJU APLIKACIJE‚ napisi mi sledece fajlove:
+
+na play.html stranici se sada samo biraju koja igra se igra ( IGRA 1 - igra1.html, IGRA 2 -igra2.html, IGRA 3 - igra3.html ), te se kilikom na jednog od tih dugmadi otvara odgovarajuca stranica
+
+
+
+
+
+
+
+stranica igra1.html - funkcionise na sledeci nacin: na ekranu se prikazuje tajmer od 60 sekundi koji odbrojava do 0 (preko cijelog ekrana, a ispod njega malo manjim fontom se ispisuju poeni). klikom na dugme "n" na tastaturi, zapocinje se odbrojavanje tajmera. tim odbrojavanjem, omogucava se unos sa tastature ( klikom na dugme  "m" se dodaje +1 na pozadinsku varijablu za poene). nakon sto tajmer stigne na 0, unos sa dugmeta "m" vise nije validan. Igra 1 je time gotova, a klikom na taster "n" se dolazi na glavni meni tj. stranicu play.html.
+
+
+
+stranica igra2.html - je igra vec postojeca ( na stranici play.html ) te ju je samo potrebno ekstaktovati u novi fajl i izbrisati kod sa play.html
+
+
+
+stranica igra3.html - prvo se ucitava glavni meni na kome se izabire broj igraca ( 1-4 mogucih ): nastavlja se pritiskom na dugme zapocni; funkcionise na sledeci nacin: na ekranu se prikazuje tajmer od 120 sekundi koji odbrojava do 0 (preko cijelog ekrana, a ispod njega se ispisuje status bar sa poenima koji ide horizontalno po ekranu i puni se (tj. subdivajduje tako da broj poena odgovara broju celija bara )). klikom na dugme "n" na tastaturi, zapocinje se odbrojavanje tajmera. tim odbrojavanjem, omogucava se unos sa tastature ( klikom na dugme  "m" se dodaje +1 na pozadinsku varijablu za poene; klikom na dugme "v" se pauzira tajmer; klikom na dugme "y" se ukljanja poen ). nakon sto tajmer stigne na 0, unos sa dugmadi "m", "v" i "y" vise nije validan. Igra 3 je time gotova, a klikom na taster "n" se refresuje stranica.
+
+
+
+
+
+STIL SVIH STRANICA TREBA DA BUDE TAJ NALIK IZ FAJLA style.css

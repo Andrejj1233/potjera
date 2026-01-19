@@ -1,0 +1,342 @@
+let pitanja = [];
+let nasumicnaPitanja = [];
+let trenutnoP = 0;
+let igracKoraci = 3;
+let lovacKoraci = 0;
+let igracOdgovor = null;
+let lovacOdgovor = null;
+let timerInterval = null;
+let keyboardEnabled = false;
+
+// Zvučni efekti
+let backgroundMusic = new Audio('background_music.mp3');
+let tickingSound = new Audio('ticking.mp3');
+let roundOverSound = new Audio('round_over.mp3');
+
+// Postavi pozadinsku muziku da se ponavlja u krug
+backgroundMusic.loop = true;
+backgroundMusic.volume = 0.3;
+
+const fileInput = document.getElementById('file-input');
+const startBtn = document.getElementById('start-button');
+const loadScreen = document.getElementById('load-screen');
+const gameScreen = document.getElementById('game-screen');
+
+// Učitavanje fajla
+if (fileInput) {
+    fileInput.addEventListener('change', (e) => {
+        const file = e.target.files[0];
+        if (file) {
+            const reader = new FileReader();
+            reader.onload = (ev) => {
+                try {
+                    const content = ev.target.result;
+                    if (file.name.endsWith('.json')) {
+                        pitanja = JSON.parse(content);
+                    } else {
+                        pitanja = parseTxt(content);
+                    }
+                    if (pitanja.length > 0) {
+                        startBtn.disabled = false;
+                        startBtn.textContent = `Započni igru (${pitanja.length} pitanja)`;
+                    }
+                } catch (err) {
+                    alert('Greška pri učitavanju fajla: ' + err.message);
+                }
+            };
+            reader.readAsText(file);
+        }
+    });
+}
+
+// Parsiranje TXT fajla
+function parseTxt(content) {
+    const lines = content.trim().split('\n');
+    const q = [];
+    for (let i = 0; i < lines.length; i += 5) {
+        if (i + 4 < lines.length) {
+            q.push({
+                pitanje: lines[i].trim(),
+                a: lines[i + 1].replace(/^a[:\)]?\s*/i, '').trim(),
+                b: lines[i + 2].replace(/^b[:\)]?\s*/i, '').trim(),
+                c: lines[i + 3].replace(/^c[:\)]?\s*/i, '').trim(),
+                tacan: lines[i + 4].toLowerCase().trim()
+            });
+        }
+    }
+    return q;
+}
+
+// Funkcija za mešanje pitanja (Fisher-Yates algoritam)
+function shuffleArray(array) {
+    const shuffled = [...array];
+    for (let i = shuffled.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+    }
+    return shuffled;
+}
+
+// Započni igru
+if (startBtn) {
+    startBtn.addEventListener('click', () => {
+        if (pitanja.length === 0) return;
+        nasumicnaPitanja = shuffleArray(pitanja);
+        loadScreen.style.display = 'none';
+        gameScreen.style.display = 'block';
+        
+        // Pokreni pozadinsku muziku
+        backgroundMusic.play().catch(e => console.log('Audio play error:', e));
+        
+        setupKeyboardControls();
+        startRound();
+    });
+}
+
+// Započni rundu
+function startRound() {
+    if (trenutnoP >= nasumicnaPitanja.length) {
+        endGame('igrac');
+        return;
+    }
+
+    if (lovacKoraci >= igracKoraci) {
+        endGame('lovac');
+        return;
+    }
+
+    igracOdgovor = null;
+    lovacOdgovor = null;
+    keyboardEnabled = false;
+
+    updateScoreboard();
+    
+    const p = nasumicnaPitanja[trenutnoP];
+    
+    // Prikaži pitanje sa typewriter efektom
+    typewriterEffect(p.pitanje, () => {
+        // Nakon 2.5s prikaži odgovore
+        setTimeout(() => {
+            showAnswers(p);
+            // Nakon još 3s pokreni tajmer
+            setTimeout(() => {
+                keyboardEnabled = true; // Omogući tastere
+                startTimer();
+            }, 3000);
+        }, 2500);
+    });
+}
+
+// Typewriter efekat
+function typewriterEffect(text, callback) {
+    const el = document.getElementById('question-text');
+    el.textContent = '';
+    let i = 0;
+    const speed = 30;
+    
+    function type() {
+        if (i < text.length) {
+            el.textContent += text.charAt(i);
+            i++;
+            setTimeout(type, speed);
+        } else {
+            callback();
+        }
+    }
+    type();
+}
+
+// Prikaži odgovore
+function showAnswers(p) {
+    const igracDiv = document.getElementById('igrac-answers');
+    const lovacDiv = document.getElementById('lovac-answers');
+    
+    igracDiv.innerHTML = '';
+    lovacDiv.innerHTML = '';
+    
+    ['a', 'b', 'c'].forEach((opt, idx) => {
+        // Igrač dugmad
+        const btnI = document.createElement('button');
+        btnI.className = 'answer-btn';
+        btnI.textContent = `${opt.toUpperCase()}) ${p[opt]}`;
+        btnI.style.animationDelay = `${idx * 0.15}s`;
+        btnI.onclick = () => selectAnswer('igrac', opt);
+        igracDiv.appendChild(btnI);
+        
+        // Lovac dugmad
+        const btnL = document.createElement('button');
+        btnL.className = 'answer-btn';
+        btnL.textContent = `${opt.toUpperCase()}) ${p[opt]}`;
+        btnL.style.animationDelay = `${idx * 0.15}s`;
+        btnL.onclick = () => selectAnswer('lovac', opt);
+        lovacDiv.appendChild(btnL);
+    });
+}
+
+// Odabir odgovora
+function selectAnswer(player, ans) {
+    if (!keyboardEnabled) return; // Blokiraj ako tastatura nije omogućena
+    
+    if (player === 'igrac') {
+        igracOdgovor = ans;
+        document.querySelectorAll('#igrac-answers .answer-btn').forEach(b => {
+            b.classList.remove('selected');
+            if (b.textContent.startsWith(ans.toUpperCase())) {
+                b.classList.add('selected');
+            }
+        });
+    } else {
+        lovacOdgovor = ans;
+        document.querySelectorAll('#lovac-answers .answer-btn').forEach(b => {
+            b.classList.remove('selected');
+            if (b.textContent.startsWith(ans.toUpperCase())) {
+                b.classList.add('selected');
+            }
+        });
+    }
+}
+
+// Postavljanje kontrola tastature
+function setupKeyboardControls() {
+    document.addEventListener('keydown', (e) => {
+        if (!keyboardEnabled) return;
+        
+        const key = e.key.toLowerCase();
+        
+        // TRAGAČ kontrole: W (a), I (b), Numpad9 (c)
+        if (key === 'w') {
+            selectAnswer('lovac', 'a');
+        } else if (key === 'i') {
+            selectAnswer('lovac', 'b');
+        } else if (key === '9' && e.location === 3) { // Numpad 9
+            selectAnswer('lovac', 'c');
+        }
+        
+        // IGRAČ kontrole: S (a), J (b), Numpad6 (c)
+        if (key === 's') {
+            selectAnswer('igrac', 'a');
+        } else if (key === 'j') {
+            selectAnswer('igrac', 'b');
+        } else if (key === '6' && e.location === 3) { // Numpad 6
+            selectAnswer('igrac', 'c');
+        }
+    });
+}
+
+// Tajmer
+function startTimer() {
+    const overlay = document.getElementById('timer-overlay');
+    const counter = document.getElementById('timer-count');
+    overlay.style.display = 'flex';
+    
+    let t = 5;
+    counter.textContent = t;
+    
+    // Pusti prvi ticking zvuk
+    tickingSound.play().catch(e => console.log('Audio play error:', e));
+    
+    timerInterval = setInterval(() => {
+        t--;
+        counter.textContent = t;
+        
+        // Pusti ticking zvuk pri svakom odbrojavanju
+        if (t > 0) {
+            tickingSound.currentTime = 0; // Resetuj na početak
+            tickingSound.play().catch(e => console.log('Audio play error:', e));
+        }
+        
+        if (t <= 0) {
+            clearInterval(timerInterval);
+            keyboardEnabled = false; // Onemogući tastere
+            overlay.style.display = 'none';
+            showResults();
+        }
+    }, 1000);
+}
+
+// Prikaži rezultate
+function showResults() {
+    // Pusti zvuk za kraj runde
+    roundOverSound.play().catch(e => console.log('Audio play error:', e));
+    
+    const p = nasumicnaPitanja[trenutnoP];
+    const overlay = document.getElementById('result-overlay');
+    
+    // Lovac odgovor
+    const lovacAnsEl = document.getElementById('lovac-answer');
+    const lovacStatusEl = document.getElementById('lovac-status');
+    if (lovacOdgovor) {
+        lovacAnsEl.textContent = `${lovacOdgovor.toUpperCase()}) ${p[lovacOdgovor]}`;
+        if (lovacOdgovor === p.tacan) {
+            lovacStatusEl.textContent = '✓ TAČNO';
+            lovacStatusEl.className = 'answer-status correct';
+            lovacKoraci++;
+        } else {
+            lovacStatusEl.textContent = '✗ NETAČNO';
+            lovacStatusEl.className = 'answer-status incorrect';
+        }
+    } else {
+        lovacAnsEl.textContent = 'Nema odgovora';
+        lovacStatusEl.textContent = '✗ NETAČNO';
+        lovacStatusEl.className = 'answer-status incorrect';
+    }
+    
+    // Igrač odgovor
+    const igracAnsEl = document.getElementById('igrac-answer');
+    const igracStatusEl = document.getElementById('igrac-status');
+    if (igracOdgovor) {
+        igracAnsEl.textContent = `${igracOdgovor.toUpperCase()}) ${p[igracOdgovor]}`;
+        if (igracOdgovor === p.tacan) {
+            igracStatusEl.textContent = '✓ TAČNO';
+            igracStatusEl.className = 'answer-status correct';
+            igracKoraci++;
+        } else {
+            igracStatusEl.textContent = '✗ NETAČNO';
+            igracStatusEl.className = 'answer-status incorrect';
+        }
+    } else {
+        igracAnsEl.textContent = 'Nema odgovora';
+        igracStatusEl.textContent = '✗ NETAČNO';
+        igracStatusEl.className = 'answer-status incorrect';
+    }
+    
+    // Tačan odgovor
+    document.getElementById('correct-answer').textContent = 
+        `${p.tacan.toUpperCase()}) ${p[p.tacan]}`;
+    
+    overlay.style.display = 'flex';
+    
+    updateScoreboard();
+    
+    // Nakon 8s sledeća runda
+    setTimeout(() => {
+        overlay.style.display = 'none';
+        trenutnoP++;
+        startRound();
+    }, 8000);
+}
+
+// Ažuriraj scoreboard
+function updateScoreboard() {
+    document.getElementById('lovac-steps').textContent = lovacKoraci;
+    document.getElementById('igrac-steps').textContent = igracKoraci;
+}
+
+// Kraj igre
+function endGame(winner) {
+    const overlay = document.getElementById('endgame-overlay');
+    const winnerText = document.getElementById('winner-text');
+    
+    if (winner === 'igrac') {
+        winnerText.textContent = '🎉 POBJEDA IGRAČA! 🎉';
+        winnerText.style.color = '#51cf66';
+    } else {
+        winnerText.textContent = '🦁 POBJEDA TRAGAČA! 🦁';
+        winnerText.style.color = '#ff6b6b';
+    }
+    
+    document.getElementById('final-lovac').textContent = lovacKoraci;
+    document.getElementById('final-igrac').textContent = igracKoraci;
+    
+    overlay.style.display = 'flex';
+}

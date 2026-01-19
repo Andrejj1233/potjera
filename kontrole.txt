@@ -1,0 +1,11 @@
+<div class="controls-info">
+                    <h4>⌨️ Kontrole tastature:</h4>
+                    <div class="control-row">
+                        <div class="control-column">
+                            <strong>TRAGAČ:</strong> Q (A) | R (B) | U (C)
+                        </div>
+                        <div class="control-column">
+                            <strong>IGRAČ:</strong> S (A) | J (B) | Num6 (C)
+                        </div>
+                    </div>
+                </div>
